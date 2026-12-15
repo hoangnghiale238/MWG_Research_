@@ -182,9 +182,9 @@
             <small>Useful for FCFF discipline, but sensitive to terminal assumptions.</small>
           </article>
           <article>
-            <span>FP&amp;A scope</span>
-            <strong>External simulation</strong>
-            <small>Not MWG internal budget; built from public actuals and model assumptions.</small>
+            <span>Model horizon</span>
+            <strong>2021A&ndash;2030E</strong>
+            <small>Historical actuals paired with driver-based chain-level projections.</small>
           </article>
         </div>
         <div class="talking-points">
@@ -571,44 +571,6 @@
         </article>
       </section>
 
-      <section id="fpa" class="section-head">
-        <p class="eyebrow">FP&A module</p>
-        <h2>External budget simulation and variance analysis</h2>
-        <p>
-          Since MWG internal budgets are not public, this module simulates a management-style
-          budget from public guidance and compares it with actual public disclosures.
-        </p>
-      </section>
-
-      <section class="dashboard-grid">
-        <article class="panel xl">
-          <div class="panel-head">
-            <div>
-              <p class="eyebrow">Budget vs actual</p>
-              <h3>Variance dashboard</h3>
-            </div>
-            <select id="fpaFilter" aria-label="Filter FP&A variance">
-              <option value="all">All metrics</option>
-              <option value="Favorable">Favorable only</option>
-              <option value="Ahead of plan">Ahead of plan</option>
-            </select>
-          </div>
-          <div id="fpaTable" class="table-wrap"></div>
-          <p class="fpa-table-note">External simulation only; periods are shown below each metric. On smaller screens, each metric is shown as a compact card.</p>
-        </article>
-
-        <article class="panel">
-          <div class="panel-head">
-            <div>
-              <p class="eyebrow">Monthly model</p>
-              <h3>2026 budget phasing</h3>
-            </div>
-            <span class="badge">Monthly</span>
-          </div>
-          <div id="monthlyChart" class="chart compact"></div>
-        </article>
-      </section>
-
       <section id="workflow" class="workflow">
         <div class="section-head compact-head">
           <p class="eyebrow">Data workflow</p>
@@ -622,7 +584,7 @@
           <li>
             <span>01</span>
             <b>Excel model</b>
-            <p>The Excel model contains the historical analysis, forecast, valuation and FP&A outputs.</p>
+            <p>The Excel model contains the historical analysis, three-statement forecast, and valuation outputs.</p>
           </li>
           <li>
             <span>02</span>
@@ -632,7 +594,7 @@
           <li>
             <span>03</span>
             <b>SQLite database</b>
-            <p>Financials, segments, peers, valuation, and FP&A tables are stored locally.</p>
+            <p>Financials, segments, peers, and valuation tables are stored locally.</p>
           </li>
           <li>
             <span>04</span>
